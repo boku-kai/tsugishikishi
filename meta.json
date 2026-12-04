@@ -1,0 +1,136 @@
+{
+ "id": "w103",
+ "repo": "tsugishikishi",
+ "repository": "https://github.com/boku-kai/tsugishikishi",
+ "title": "継色紙",
+ "writer": "伝小野道風",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Attributed_to_Ono-no-Michikaze_-_FRAGMENT_TSUGI-SHIKISHI_-_Google_Art_Project.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Attributed_to_Ono-no-Michikaze_-_FRAGMENT_TSUGI-SHIKISHI_-_Google_Art_Project.jpg",
+   "width": 4001,
+   "height": 2001,
+   "license": "Public domain",
+   "artist": "Attributed to Ono no Michikaze",
+   "credit": "YAEgrhzLVmeVVg at Google Cultural Institute, zoom level maximum",
+   "description": "Important Cultural Property (Japan)",
+   "date": "The mid-tenth century"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:TUGI_SHIKISHI.JPG",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/9/9c/TUGI_SHIKISHI.JPG",
+   "width": 1396,
+   "height": 756,
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "credit": "SHO-EN, VOL.6, No.1, 1916Jan, Tokyo",
+   "description": "TUGI_SHIKISI (Calligraphy Sheet Jointed), Ink on Paper, 12th century, Japan",
+   "date": "ACE12thcentury"
+  },
+  {
+   "file": "images/03.jpg",
+   "thumb": "thumbs/03.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E7%B6%99%E8%89%B2%E7%B4%99%EF%BC%88%E3%81%AA%E3%81%A4%E3%81%AE%E3%82%88%E3%81%AF%EF%BC%89.png",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/7/76/%E7%B6%99%E8%89%B2%E7%B4%99%EF%BC%88%E3%81%AA%E3%81%A4%E3%81%AE%E3%82%88%E3%81%AF%EF%BC%89.png",
+   "width": 1125,
+   "height": 595,
+   "license": "Public domain",
+   "artist": "小野道風",
+   "credit": "https://bunka.nii.ac.jp/heritages/heritagebig/133944/1/1",
+   "description": "継色紙（なつのよは）",
+   "date": "Heian period（794 - 1185）"
+  }
+ ],
+ "books": [
+  {
+   "dir": "ndl/1017892",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1017892",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1017892/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1017892/images/042.jpg",
+     "thumb": "ndl/1017892/thumbs/042.jpg",
+     "frame": 42,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000042",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      770,
+      430,
+      930,
+      1590
+     ]
+    },
+    {
+     "file": "ndl/1017892/images/043.jpg",
+     "thumb": "ndl/1017892/thumbs/043.jpg",
+     "frame": 43,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000043",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      688,
+      400,
+      1128,
+      1624
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1907743",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1907743",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1907743/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1907743/images/040.jpg",
+     "thumb": "ndl/1907743/thumbs/040.jpg",
+     "frame": 40,
+     "original": "https://dl.ndl.go.jp/api/iiif/1907743/R0000040",
+     "width": 3880,
+     "height": 2714,
+     "rect": [
+      582,
+      676,
+      2484,
+      1412
+     ]
+    },
+    {
+     "file": "ndl/1907743/images/041.jpg",
+     "thumb": "ndl/1907743/thumbs/041.jpg",
+     "frame": 41,
+     "original": "https://dl.ndl.go.jp/api/iiif/1907743/R0000041",
+     "width": 3880,
+     "height": 2714,
+     "rect": [
+      646,
+      540,
+      2452,
+      1652
+     ]
+    }
+   ]
+  }
+ ]
+}
